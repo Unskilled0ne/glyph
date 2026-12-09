@@ -1,3 +1,5 @@
+> **Moved.** This project now lives in [`hardening-labs/glyph`](https://github.com/Unskilled0ne/hardening-labs/tree/main/glyph) with its full history. This repository is archived.
+
 # glyph
 
 **Unicode normalized before identity checks — the look-alike-name bypass proven blocked both ways in CI.**
